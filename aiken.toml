@@ -1,0 +1,18 @@
+name = "matt/example_contracts"
+version = "0.0.0"
+compiler = "v1.1.7"
+plutus = "v3"
+license = "Apache-2.0"
+description = "Aiken contracts for project 'matt/example_contracts'"
+
+[repository]
+user = "matt"
+project = "example_contracts"
+platform = "github"
+
+[[dependencies]]
+name = "aiken-lang/stdlib"
+version = "v2.1.0"
+source = "github"
+
+[config]
